@@ -56,6 +56,7 @@
     grid-column: span 6 !important;
   }
   
+  .bento-grid > .bento-span-12,
   .bento-span-12 {
     grid-column: span 12 !important;
   }
@@ -126,17 +127,21 @@
 
 /* Card Grid 3rd Card Centering for Tablets */
 @media (max-width: 1024px) and (min-width: 700px) {
-  .card-grid {
+  .card-grid,
+  .inclusions-grid {
     grid-template-columns: repeat(2, 1fr) !important;
   }
-  .card-grid > .card-item:nth-child(3):last-child {
+  .card-grid > .card-item:nth-child(3):last-child,
+  .inclusions-grid > .bento-card:nth-child(3):last-child {
     grid-column: span 2 !important;
     justify-self: center !important;
     max-width: calc(50% - 1.25rem) !important;
+    width: 100%;
   }
 }
 @media (max-width: 699px) {
-  .card-grid {
+  .card-grid,
+  .inclusions-grid {
     grid-template-columns: 1fr !important;
   }
 }

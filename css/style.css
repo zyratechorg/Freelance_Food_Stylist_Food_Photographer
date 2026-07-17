@@ -339,7 +339,7 @@ body.hover-link .custom-cursor-follower {
 .home-header:not(.scrolled) .nav-cta-btn {
   background-color: #fff;
   border-color: #fff;
-  color: var(--text-primary) !important;
+  color: #1F1E1C !important;
 }
 
 .home-header:not(.scrolled) .nav-cta-btn:hover {
@@ -1209,7 +1209,7 @@ section {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2.2fr 1fr 1.3fr 1.3fr;
+  grid-template-columns: 2fr 0.8fr 1fr 1fr 2fr;
   gap: var(--spacing-md);
   margin-bottom: var(--spacing-md);
 }
@@ -1279,6 +1279,11 @@ section {
   flex-grow: 1;
   padding: 0.5rem;
   color: var(--text-primary);
+}
+
+.newsletter-input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.7;
 }
 
 .newsletter-btn {
@@ -1431,7 +1436,7 @@ section {
 .timeline-list::before {
   content: '';
   position: absolute;
-  left: 4px;
+  left: 0;
   top: 0;
   bottom: 0;
   width: 1px;
@@ -1453,7 +1458,7 @@ section {
   border-radius: var(--radius-round);
   background-color: var(--accent-gold);
   transform: translateX(-4.5px);
-  box-shadow: 0 0 0 4px var(--bg-color);
+  box-shadow: 0 0 0 4px var(--bg-color-alt);
 }
 
 .timeline-year {
@@ -1576,7 +1581,7 @@ section {
 
 [dir="rtl"] .timeline-list::before {
   left: auto;
-  right: 4px;
+  right: 0;
 }
 
 [dir="rtl"] .timeline-row::before {
