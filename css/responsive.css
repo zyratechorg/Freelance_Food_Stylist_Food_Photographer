@@ -52,7 +52,7 @@
     padding: 0 var(--spacing-md);
   }
   
-  .bento-card {
+  .bento-grid > .bento-card {
     grid-column: span 6 !important;
   }
   
@@ -149,6 +149,10 @@
     --header-height: 80px;
   }
   
+  .container {
+    padding: 0 1.5rem;
+  }
+  
   /* Masonry adjust to 2 columns */
   .masonry-grid {
     columns: 2;
@@ -161,7 +165,7 @@
     gap: 1.5rem;
   }
   
-  .bento-card {
+  .bento-grid > .bento-card {
     grid-column: span 12 !important;
   }
   
@@ -190,6 +194,10 @@
   :root {
     --spacing-xl: 3rem;
     --spacing-lg: 1.5rem;
+  }
+  
+  .container {
+    padding: 0 1rem;
   }
   
   body {
@@ -265,11 +273,16 @@
     padding-top: calc(var(--header-height) + var(--spacing-md) + 1.5rem) !important;
     padding-bottom: var(--spacing-md) !important;
   }
+}
 
-  /* Center the 3rd bento card when it wraps to the second row (Home 2 and About) */
+/* Center the 3rd bento card when it wraps to the second row (Home 2 and About) on Tablet only */
+@media (max-width: 1024px) and (min-width: 769px) {
   .bento-grid > .bento-card:nth-child(3) {
     grid-column: 4 / span 6 !important;
   }
+}
+
+@media (max-width: 1024px) {
 
   /* Center the service buttons inside bento cards on tablet view */
   .bento-card .btn {
@@ -300,6 +313,13 @@
   /* Reduce image cropping on the Daylight Studio banner for mobile */
   .about-studio-banner {
     height: 250px !important;
+  }
+}
+
+/* Explicit mobile override to ensure the 3rd bento card spans the full width */
+@media (max-width: 768px) {
+  .bento-grid > .bento-card:nth-child(3) {
+    grid-column: span 12 !important;
   }
 }
 

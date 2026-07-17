@@ -199,8 +199,8 @@ body.hover-link .custom-cursor-follower {
 /* Cursor Image Preview Overlay */
 .cursor-image-preview {
   position: fixed;
-  width: 150px;
-  height: 200px;
+  width: 90px;
+  height: 120px;
   border-radius: var(--radius-md);
   overflow: hidden;
   pointer-events: none;
@@ -310,6 +310,42 @@ body.hover-link .custom-cursor-follower {
 
 .nav-link:hover::after, .nav-link.active::after {
   width: 100%;
+}
+
+.nav-cta-btn {
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-nav);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.5rem 1.1rem;
+  background-color: var(--accent-gold);
+  color: var(--bg-color) !important;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-gold);
+  transition: var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.nav-cta-btn:hover {
+  background-color: transparent;
+  color: var(--accent-gold) !important;
+}
+
+/* On transparent home header before scroll */
+.home-header:not(.scrolled) .nav-cta-btn {
+  background-color: #fff;
+  border-color: #fff;
+  color: var(--text-primary) !important;
+}
+
+.home-header:not(.scrolled) .nav-cta-btn:hover {
+  background-color: transparent;
+  color: #fff !important;
+  border-color: #fff;
 }
 
 .nav-controls {
@@ -473,8 +509,11 @@ section {
   gap: 2rem;
 }
 
-.bento-card {
+.bento-span-4 {
   grid-column: span 4;
+}
+
+.bento-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
@@ -1170,17 +1209,17 @@ section {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
+  grid-template-columns: 2.2fr 1fr 1.3fr 1.3fr;
   gap: var(--spacing-md);
   margin-bottom: var(--spacing-md);
 }
 
 .footer-col {
-  grid-column: span 2;
+  grid-column: auto;
 }
 
 .footer-col-lg {
-  grid-column: span 6;
+  grid-column: auto;
 }
 
 .footer-logo {
@@ -1941,18 +1980,7 @@ section {
 }
 
 .centered-timeline .timeline-row::before {
-  content: '';
-  position: relative;
-  left: auto;
-  top: auto;
-  display: block;
-  width: 8px;
-  height: 8px;
-  border-radius: var(--radius-round);
-  background-color: var(--accent-gold);
-  transform: none;
-  box-shadow: none;
-  margin-bottom: 1.5rem;
+  display: none;
 }
 
 .centered-timeline .timeline-year {
@@ -2198,6 +2226,122 @@ body.mobile-menu-active .header .nav-controls .theme-toggle {
   gap: 2rem;
   text-align: center;
   align-items: center;
+}
+
+/* Connected Vertical Timeline for About page Milestones */
+.about-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.about-timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--border-light);
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.about-timeline .timeline-row {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 3.5rem;
+  max-width: 650px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about-timeline .timeline-row::before {
+  content: '';
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-round);
+  background-color: var(--bg-color-alt);
+  border: 3px solid var(--accent-gold);
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 0 6px var(--bg-color-alt);
+}
+
+.about-timeline .timeline-year {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: var(--font-weight-h2);
+  color: var(--accent-gold);
+  margin-bottom: 0.5rem;
+}
+
+.about-timeline .timeline-info {
+  text-align: center;
+}
+
+.about-timeline .timeline-info h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.about-timeline .timeline-info p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Spotlight Bento Card Layout */
+.spotlight-card {
+  padding: 0 !important;
+  display: grid;
+  grid-template-columns: 8fr 4fr;
+  overflow: hidden;
+  min-height: 500px;
+  background-color: var(--bg-card);
+}
+
+.spotlight-card-img {
+  position: relative;
+  min-height: 350px;
+}
+
+.spotlight-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.spotlight-card-content {
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 991px) {
+  .spotlight-card {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  
+  .spotlight-card-img {
+    height: 350px;
+    min-height: auto;
+  }
+  
+  .spotlight-card-img img {
+    position: relative;
+  }
 }
 
 

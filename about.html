@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/responsive.css?v=2">
 </head>
 <body>
 
@@ -38,7 +38,7 @@
         <a href="services.html" class="nav-link">Services</a>
         <a href="clients.html" class="nav-link">Clients</a>
         <a href="pricing.html" class="nav-link">Rates</a>
-        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="nav-cta-btn">Reach Me</a>
       </nav>
 
       <div class="nav-controls">
@@ -69,7 +69,7 @@
     <a href="services.html" class="nav-link">Services</a>
     <a href="clients.html" class="nav-link">Clients</a>
     <a href="pricing.html" class="nav-link">Rates</a>
-    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="nav-cta-btn" style="margin-top: 1rem; width: 100%; text-align: center;">Reach Me</a>
     <div class="drawer-controls">
       <button class="dir-toggle" aria-label="Toggle text direction">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
@@ -81,15 +81,15 @@
   </div>
 
   <!-- SECTION 1: ABOUT HERO -->
-  <section class="hero" style="min-height: 70vh; display: flex; align-items: center; padding-top: var(--spacing-xl);">
+  <section class="hero" style="min-height: calc(100vh - var(--header-height)); display: flex; align-items: center; padding: var(--header-height) 0 var(--spacing-sm) 0; overflow: hidden;">
     <div class="container">
       <div class="bento-grid" style="align-items: center;">
         <div class="bento-card bento-span-5 reveal reveal-fade-left" style="background:none; border:none; box-shadow:none; padding:0;">
-          <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 3/4;">
+          <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); max-height: 45vh; aspect-ratio: 1 / 1;">
             <img src="images/about/portrait.png" alt="Elena Rostova Portrait" style="width: 100%; height: 100%; object-fit: cover;">
           </div>
         </div>
-        <div class="bento-card bento-span-7 reveal reveal-fade-right" style="background:none; border:none; box-shadow:none; padding:0;">
+        <div class="bento-card bento-span-7 reveal reveal-fade-right" style="background:none; border:none; box-shadow:none; padding:0; overflow:visible;">
           <span class="section-tag">Creative Bio</span>
           <h1 style="font-family: var(--font-serif); font-size: clamp(2.5rem, 5vw, 3.8rem); line-height: 1.1; margin-bottom: 2rem;">
             Elena Rostova
@@ -139,7 +139,7 @@
         <h2>Milestones & Studio History</h2>
       </div>
 
-      <div class="centered-timeline reveal reveal-fade-up">
+      <div class="about-timeline reveal reveal-fade-up">
         <div class="timeline-row">
           <div class="timeline-year">2020 - Present</div>
           <div class="timeline-info">
@@ -269,7 +269,7 @@
   </section>
 
   <!-- SECTION 8: FAQ ACCORDION -->
-  <section style="background-color: var(--bg-color-alt);">
+  <section style="background-color: var(--bg-color);">
     <div class="container" style="max-width: 900px;">
       <div class="section-header" style="text-align: center; margin: 0 auto var(--spacing-lg) auto;">
         <span class="section-tag">Help Center</span>
@@ -328,6 +328,21 @@
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: PREMIUM CTA BANNER -->
+  <section style="background: linear-gradient(135deg, var(--bg-color-alt), var(--accent-olive-light)); padding: var(--spacing-xl) 0;">
+    <div class="container" style="text-align: center; max-width: 900px;">
+      <span class="section-tag reveal reveal-fade-up">Let's Collaborate</span>
+      <h2 class="reveal reveal-fade-up" style="margin-bottom: 2rem;">Ready to elevate your culinary brand imagery?</h2>
+      <p class="reveal reveal-fade-up" style="max-width: 600px; margin: 0 auto 2.5rem auto;">
+        Whether you are a Michelin-starred restaurant launching a new menu, or an advertising agency directing an FMCG campaign, we provide tailored culinary styling and premium captures.
+      </p>
+      <div class="reveal reveal-fade-up" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary">Book Consultation</a>
+        <a href="pricing.html" class="btn btn-secondary">Request Rate Card</a>
       </div>
     </div>
   </section>

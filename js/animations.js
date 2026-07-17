@@ -117,9 +117,12 @@ document.addEventListener('DOMContentLoaded', () => {
   horizontalContainers.forEach(container => {
     container.addEventListener('wheel', (e) => {
       if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
-        e.preventDefault();
+        const prevScrollLeft = container.scrollLeft;
         container.scrollLeft += e.deltaY;
+        if (container.scrollLeft !== prevScrollLeft) {
+          e.preventDefault();
+        }
       }
-    });
+    }, { passive: false });
   });
 });

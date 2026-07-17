@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/responsive.css?v=2">
 </head>
 <body>
 
@@ -38,7 +38,7 @@
         <a href="services.html" class="nav-link">Services</a>
         <a href="clients.html" class="nav-link">Clients</a>
         <a href="pricing.html" class="nav-link">Rates</a>
-        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="nav-cta-btn">Reach Me</a>
       </nav>
 
       <div class="nav-controls">
@@ -69,7 +69,7 @@
     <a href="services.html" class="nav-link">Services</a>
     <a href="clients.html" class="nav-link">Clients</a>
     <a href="pricing.html" class="nav-link">Rates</a>
-    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="nav-cta-btn" style="margin-top: 1rem; width: 100%; text-align: center;">Reach Me</a>
     <div class="drawer-controls">
       <button class="dir-toggle" aria-label="Toggle text direction">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
@@ -90,34 +90,45 @@
   </section>
 
   <!-- SECTION 2: CONTACT INFORMATION -->
-  <section style="padding: var(--spacing-lg) 0;">
+  <section style="padding: var(--spacing-md) 0;">
     <div class="container">
-      <div class="reveal reveal-fade-up" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 3rem;">
-        <div>
-          <span class="section-tag">Direct Lines</span>
-          <h3 style="margin-top:0.5rem; margin-bottom:1rem;">Studio Inquiries</h3>
-          <div class="contact-info-grid">
-            <div class="contact-info-row">
-              <span class="contact-label">Email:</span>
-              <span class="contact-value">bookings@elenarostova.studio</span>
-            </div>
-            <div class="contact-info-row">
-              <span class="contact-label">Phone:</span>
-              <span class="contact-value">+1 (212) 555-8976</span>
-            </div>
-            <div class="contact-info-row">
-              <span class="contact-label">Hours:</span>
-              <span class="contact-value">Mon - Fri: 9am - 6pm EST</span>
+      <div class="bento-grid" style="align-items: stretch;">
+        <!-- Card 1: Direct Lines -->
+        <div class="bento-card bento-span-6 reveal reveal-fade-left" style="padding: 2.5rem; background-color: var(--bg-card); display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="section-tag" style="color: var(--accent-gold); margin-bottom: 1rem;">Direct Lines</span>
+            <h3 style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem;">Studio Inquiries</h3>
+            <div class="contact-info-grid">
+              <div class="contact-info-row" style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-light);">
+                <span class="contact-label" style="font-weight: 500; color: var(--text-muted);">Email:</span>
+                <span class="contact-value" style="font-weight: 500;"><a href="mailto:bookings@elenarostova.studio" style="color: var(--text-primary); text-decoration: none;">bookings@elenarostova.studio</a></span>
+              </div>
+              <div class="contact-info-row" style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-light);">
+                <span class="contact-label" style="font-weight: 500; color: var(--text-muted);">Phone:</span>
+                <span class="contact-value" style="font-weight: 500;"><a href="tel:+12125558976" style="color: var(--text-primary); text-decoration: none;">+1 (212) 555-8976</a></span>
+              </div>
+              <div class="contact-info-row" style="padding: 0.5rem 0;">
+                <span class="contact-label" style="font-weight: 500; color: var(--text-muted);">Hours:</span>
+                <span class="contact-value" style="color: var(--text-secondary);">Mon - Fri: 9am - 6pm EST</span>
+              </div>
             </div>
           </div>
         </div>
 
-        <div>
-          <span class="section-tag">Our Studio</span>
-          <h3 style="margin-top:0.5rem; margin-bottom:1rem;">Physical Space</h3>
-          <p style="margin-bottom:0.5rem;">12 Vintage Oak Lane,</p>
-          <p style="margin-bottom:0.5rem;">Kitchener Studio District,</p>
-          <p>New York, NY 10013</p>
+        <!-- Card 2: Our Studio -->
+        <div class="bento-card bento-span-6 reveal reveal-fade-right" style="padding: 2.5rem; background-color: var(--bg-card); display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="section-tag" style="color: var(--accent-gold); margin-bottom: 1rem;">Our Studio</span>
+            <h3 style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem;">Physical Space</h3>
+            <div style="line-height: 1.6; color: var(--text-secondary); font-size: 1.05rem;">
+              12 Vintage Oak Lane,<br>
+              Kitchener Studio District,<br>
+              New York, NY 10013
+            </div>
+          </div>
+          <div style="margin-top: 1.5rem;">
+            <a href="https://maps.google.com" target="_blank" class="btn btn-secondary" style="width: 100%; text-align: center; padding: 0.75rem 1.5rem;">Get Directions</a>
+          </div>
         </div>
       </div>
     </div>
@@ -281,15 +292,15 @@
       </div>
 
       <div class="bento-grid stagger-container">
-        <div class="bento-card centered" style="padding:2rem;">
+        <div class="bento-card bento-span-4 centered" style="padding:2rem;">
           <h4 style="font-family:var(--font-sans); font-size:1.15rem; font-weight:500; margin-bottom:0.5rem;">01 / Brief Submission</h4>
           <p style="font-size:0.9rem; color:var(--text-secondary); margin:0;">Submit project date preferences, budgets, and visual moodboards to align styling targets.</p>
         </div>
-        <div class="bento-card centered" style="padding:2rem;">
+        <div class="bento-card bento-span-4 centered" style="padding:2rem;">
           <h4 style="font-family:var(--font-sans); font-size:1.15rem; font-weight:500; margin-bottom:0.5rem;">02 / Prop Alignment</h4>
           <p style="font-size:0.9rem; color:var(--text-secondary); margin:0;">Elena aligns colors, ceramics, silverware, and sourcing sheets for client approval.</p>
         </div>
-        <div class="bento-card centered" style="padding:2rem;">
+        <div class="bento-card bento-span-4 centered" style="padding:2rem;">
           <h4 style="font-family:var(--font-sans); font-size:1.15rem; font-weight:500; margin-bottom:0.5rem;">03 / Plating Capture</h4>
           <p style="font-size:0.9rem; color:var(--text-secondary); margin:0;">Dishes are styled and prepped. Live monitor reviews occur on-set. Retouch outputs follow.</p>
         </div>
@@ -307,26 +318,49 @@
 
       <div class="reveal reveal-fade-up" style="display:flex; flex-direction:column; border-top: 1px solid var(--border-light);">
         <a href="#" class="tilt-card" style="display:flex; justify-content:space-between; align-items:center; padding: 2rem 0; border-bottom: 1px solid var(--border-light); font-size: clamp(1.5rem, 3vw, 2.2rem); font-family: var(--font-serif);" data-magnetic>
-          <span>Instagram</span>
+          <span style="display: flex; align-items: center; gap: 1.5rem;">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" style="color: var(--accent-gold);"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            Instagram
+          </span>
           <span style="font-size:1rem; font-family:var(--font-sans); color:var(--accent-gold);">@ElenaFoodArt</span>
         </a>
         <a href="#" class="tilt-card" style="display:flex; justify-content:space-between; align-items:center; padding: 2rem 0; border-bottom: 1px solid var(--border-light); font-size: clamp(1.5rem, 3vw, 2.2rem); font-family: var(--font-serif);" data-magnetic>
-          <span>Behance</span>
+          <span style="display: flex; align-items: center; gap: 1.5rem;">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" style="color: var(--accent-gold);"><path d="M22 7h-7v1.5h7V7zm-9 3c0-2.73-1.748-4-4.5-4H2v14h6.5c3.273 0 4.5-1.758 4.5-4.5 0-1.446-.316-2.502-1.393-3.09 1.144-.45 1.393-1.708 1.393-2.41zm-8 4.5h2.5c1.438 0 2 .42 2 1.25S9.938 17 8.5 17H5v-4.5zM5 8h2c1.238 0 1.5.39 1.5 1.13S8.238 10.5 7 10.5H5V8zm12.35 2.5c-2.483 0-4.35 1.5-4.35 4.5S14.867 19.5 17.35 19.5c2.316 0 3.738-1.258 4-3.25H19.5c-.172.585-.688 1.25-2.15 1.25-1.572 0-2-1.07-2-1.75h6c.078-2.617-.92-5.25-4-5.25zm-1.85 3.5c0-.68.428-1.75 1.85-1.75s1.85 1.07 1.85 1.75h-3.7z"/></svg>
+            Behance
+          </span>
           <span style="font-size:1rem; font-family:var(--font-sans); color:var(--accent-gold);">ElenaRostova</span>
         </a>
         <a href="#" class="tilt-card" style="display:flex; justify-content:space-between; align-items:center; padding: 2rem 0; border-bottom: 1px solid var(--border-light); font-size: clamp(1.5rem, 3vw, 2.2rem); font-family: var(--font-serif);" data-magnetic>
-          <span>Pinterest</span>
+          <span style="display: flex; align-items: center; gap: 1.5rem;">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" style="color: var(--accent-gold);"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.41 7.61 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.966 1.406-5.966s-.359-.72-.359-1.781c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.607 0 11.985-5.36 11.985-11.987C23.97 5.39 18.592.022 12.017.022z"/></svg>
+            Pinterest
+          </span>
           <span style="font-size:1rem; font-family:var(--font-sans); color:var(--accent-gold);">RostovaFoodStyle</span>
+        </a>
+        <a href="#" class="tilt-card" style="display:flex; justify-content:space-between; align-items:center; padding: 2rem 0; border-bottom: 1px solid var(--border-light); font-size: clamp(1.5rem, 3vw, 2.2rem); font-family: var(--font-serif);" data-magnetic>
+          <span style="display: flex; align-items: center; gap: 1.5rem;">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" style="color: var(--accent-gold);"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            LinkedIn
+          </span>
+          <span style="font-size:1rem; font-family:var(--font-sans); color:var(--accent-gold);">elena-rostova</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 8: CTA FOOTER NOTE -->
-  <section style="background: linear-gradient(135deg, var(--bg-color-alt), var(--accent-olive-light)); text-align: center;">
-    <div class="container" style="max-width: 600px;">
-      <p style="font-family: var(--font-serif); font-size: 1.5rem; font-style: italic; color: var(--text-primary);">"Visual storytelling makes the temporary art of food eternal."</p>
-      <span class="section-tag" style="margin-top:1rem;">Elena Rostova Studio</span>
+  <!-- SECTION 8: PREMIUM CTA BANNER -->
+  <section style="background: linear-gradient(135deg, var(--bg-color-alt), var(--accent-olive-light)); padding: var(--spacing-xl) 0;">
+    <div class="container" style="text-align: center; max-width: 900px;">
+      <span class="section-tag reveal reveal-fade-up">Let's Collaborate</span>
+      <h2 class="reveal reveal-fade-up" style="margin-bottom: 2rem;">Ready to elevate your culinary brand imagery?</h2>
+      <p class="reveal reveal-fade-up" style="max-width: 600px; margin: 0 auto 2.5rem auto;">
+        Whether you are a Michelin-starred restaurant launching a new menu, or an advertising agency directing an FMCG campaign, we provide tailored culinary styling and premium captures.
+      </p>
+      <div class="reveal reveal-fade-up" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary">Book Consultation</a>
+        <a href="pricing.html" class="btn btn-secondary">Request Rate Card</a>
+      </div>
     </div>
   </section>
 
