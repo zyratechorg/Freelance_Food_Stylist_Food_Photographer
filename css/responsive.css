@@ -44,7 +44,8 @@
 
   /* Hide header toggles on mobile/tablet (inside mobile drawer instead) */
   .header .dir-toggle,
-  .header .theme-toggle {
+  .header .theme-toggle,
+  .header .nav-cta-btn {
     display: none;
   }
   
