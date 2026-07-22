@@ -76,42 +76,13 @@ document.addEventListener('DOMContentLoaded', () => {
     // Clear masonry container HTML
     masonryContainer.innerHTML = '';
     
-    // Determine number of columns based on screen width
-    let colCount = 3;
-    if (window.innerWidth <= 480) {
-      colCount = 1;
-    } else if (window.innerWidth <= 768) {
-      colCount = 2;
-    }
-    
-    // Create column wrappers
-    const cols = [];
-    for (let i = 0; i < colCount; i++) {
-      const colDiv = document.createElement('div');
-      colDiv.className = 'masonry-col';
-      colDiv.style.flex = '1';
-      colDiv.style.display = 'flex';
-      colDiv.style.flexDirection = 'column';
-      colDiv.style.gap = '2rem';
-      masonryContainer.appendChild(colDiv);
-      cols.push(colDiv);
-    }
-    
-    // Distribute items
+    // Filter and append items directly into CSS grid container
     const activeFilter = document.querySelector('.filter-btn.active')?.getAttribute('data-filter') || 'all';
     
     originalItems.forEach(item => {
       const category = item.getAttribute('data-category');
       if (activeFilter === 'all' || category === activeFilter) {
-        // Distribute to the shortest column
-        let shortestCol = cols[0];
-        for (let i = 1; i < cols.length; i++) {
-          if (cols[i].offsetHeight < shortestCol.offsetHeight) {
-            shortestCol = cols[i];
-          }
-        }
-        // Clone/Append item
-        shortestCol.appendChild(item);
+        masonryContainer.appendChild(item);
       }
     });
     

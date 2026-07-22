@@ -159,9 +159,10 @@
     padding: 0 1.5rem;
   }
   
-  /* Masonry adjust to 2 columns */
+  /* Portfolio grid adjust to 2 columns */
   .masonry-grid {
-    columns: 2;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
   }
   
   .section-header-split {
@@ -224,7 +225,8 @@
   }
   
   .masonry-grid {
-    columns: 1;
+    grid-template-columns: 1fr !important;
+    gap: 1.25rem;
   }
   
   .portfolio-grid {
